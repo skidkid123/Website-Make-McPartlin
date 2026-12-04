@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C McPartlin Plastering Specialist | Ealing &amp; West London</title>
+<meta name="description" content="Plastering, skimming, coving, cornicing and rendering in Ealing and West London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9ebe8;--panel:#dadeda;--ink:#1d2326;--mute:#555f62;--acc:#2a4bd7;--onacc:#fff;--line:#b9c0bb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171c1e;--panel:#21282a;--ink:#e8ebe9;--mute:#9aa5a8;--acc:#7f9bff;--onacc:#0f1530;--line:#38424a}}
+:root[data-theme="dark"]{--bg:#171c1e;--panel:#21282a;--ink:#e8ebe9;--mute:#9aa5a8;--acc:#7f9bff;--onacc:#0f1530;--line:#38424a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0}
+.brand{font:800 1.1rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+.call{background:var(--acc);color:var(--onacc);padding:.6rem 1.1rem;border-radius:4px;text-decoration:none;font-weight:600}
+.hero{padding:2rem 0 3rem;display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:860px){.hero{grid-template-columns:1fr 1.1fr;align-items:center;gap:3rem}}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.03em}
+.lead{max-width:34ch;color:var(--mute);margin:1.2rem 0 1.6rem;font-size:1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{padding:.8rem 1.3rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+/* trowel slider */
+.wall{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;user-select:none;touch-action:pan-y;border:1px solid var(--line)}
+.rough,.smooth{position:absolute;inset:0}
+.rough{background:#a9a99f;filter:none}
+.rough img,.smooth img{width:100%;height:100%;display:block;object-fit:cover}
+.smooth{background:#e4e2dc;clip-path:inset(0 0 0 var(--x,50%))}
+.edge{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:var(--acc);transform:translateX(-1.5px);pointer-events:none}
+.edge::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:var(--acc);box-shadow:inset 0 0 0 12px var(--acc),inset 0 0 0 14px var(--onacc)}
+.tag{position:absolute;bottom:.7rem;padding:.25rem .6rem;background:var(--ink);color:var(--bg);font-size:.85rem;border-radius:3px}
+.tag.l{left:.7rem}.tag.r{right:.7rem}
+.wall input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.wall:focus-within{outline:3px solid var(--acc);outline-offset:3px}
+.note{font-size:.9rem;color:var(--mute);margin:.6rem 0 0}
+section{padding:3.2rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;letter-spacing:-.02em;margin-bottom:1.6rem}
+.svc{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.svc div{background:var(--panel);padding:1.3rem;border-radius:6px}
+.svc h3{font-size:1.25rem;margin-bottom:.4rem}
+.svc p{margin:0;color:var(--mute);font-size:.98rem}
+.two{display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}
+.areas{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.areas li{border:1px solid var(--line);padding:.35rem .8rem;border-radius:999px}
+.rate{font:800 clamp(2.8rem,8vw,4.5rem) "Bricolage Grotesque",sans-serif;line-height:1;letter-spacing:-.04em}
+.rate small{display:inline-block;margin-left:.35rem;color:var(--mute);font:500 1rem/1.2 "Public Sans",system-ui,sans-serif;letter-spacing:0;vertical-align:baseline}
+.review-head{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;margin-bottom:1.5rem}
+.review-head h2{margin-bottom:.7rem}
+.review-head p{margin:0;color:var(--mute)}
+.review-score{flex-shrink:0}
+.stars{color:var(--acc);font-size:1rem;letter-spacing:.12em;margin:.5rem 0}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.review-card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.25rem}
+.review-card blockquote{margin:0 0 1rem;font-size:1rem;line-height:1.55}
+.review-card p{margin:0;color:var(--mute);font-size:.9rem}
+.review-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.review-link{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1rem;border:1px solid var(--ink);border-radius:4px;text-decoration:none;font-weight:600;transition:background .18s,color .18s,transform .18s}
+.review-link:hover{background:var(--ink);color:var(--bg);transform:translateY(-1px)}
+.review-link.primary{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.review-link.primary:hover{filter:brightness(.92)}
+.review-form{display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem;margin-top:1.5rem;padding:1.5rem;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.review-form-copy h3{font-size:1.35rem;margin:0 0 .5rem}
+.review-form-copy p,.review-consent{margin:0;color:var(--mute);font-size:.92rem}
+.review-form form{display:grid;gap:1rem}
+.form-row{display:grid;gap:.4rem}
+.form-row label,.rating-choice legend{font-weight:600;font-size:.95rem}
+.form-row input,.form-row textarea{width:100%;padding:.75rem .85rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}
+.form-row textarea{resize:vertical;min-height:7rem}
+.rating-choice{border:0;padding:0;margin:0}
+.rating-choice legend{margin-bottom:.35rem}
+.rating-options{display:flex;gap:.3rem}
+.rating-options label{position:relative;cursor:pointer;color:var(--line);font-size:1.8rem;line-height:1;transition:color .15s,transform .15s}
+.rating-options:has(input[value="1"]:checked) label:nth-child(-n+1),.rating-options:has(input[value="2"]:checked) label:nth-child(-n+2),.rating-options:has(input[value="3"]:checked) label:nth-child(-n+3),.rating-options:has(input[value="4"]:checked) label:nth-child(-n+4),.rating-options:has(input[value="5"]:checked) label:nth-child(-n+5){color:var(--acc)}
+.rating-options label:has(input:checked) span[aria-hidden="true"]{filter:drop-shadow(0 1px 2px #0002)}
+.rating-options label:hover{transform:translateY(-2px)}
+.rating-options input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.rating-options label:focus-within{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+.review-submit-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.review-submit{border:0;border-radius:4px;background:var(--acc);color:var(--onacc);padding:.75rem 1.1rem;font:600 1rem "Public Sans",system-ui,sans-serif;cursor:pointer;transition:transform .15s,filter .15s}
+.review-submit:hover{transform:translateY(-1px);filter:brightness(.93)}
+.review-submit:disabled{opacity:.6;cursor:wait;transform:none}
+.review-status{margin:0;color:var(--mute);font-size:.92rem}
+.rating-note{display:block;color:var(--mute);font-size:.78rem;font-weight:400;letter-spacing:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.review-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media(max-width:700px){.review-form{grid-template-columns:1fr;gap:1rem;padding:1.15rem}}
+
+@media(max-width:600px){.review-head{align-items:flex-start;flex-direction:column;gap:.5rem}.review-score{display:flex;align-items:center;gap:.8rem}.stars{margin:0}}
+.contact{background:var(--ink);color:var(--bg);border-radius:8px;padding:2rem;margin-bottom:2.5rem}
+.contact h2{margin-bottom:1rem}
+.contact a{display:block;font:800 clamp(1.5rem,4.5vw,2.4rem) "Bricolage Grotesque",sans-serif;text-decoration:none;margin:.2rem 0}
+.contact a:hover{text-decoration:underline}
+.contact p{margin:.8rem 0 0;opacity:.8}
+footer{padding:1.5rem 0 2rem;color:var(--mute);font-size:.9rem}
+@media(prefers-reduced-motion:no-preference){.edge{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#top">C McPartlin Plastering</a>
+  <a class="call" href="tel:07958465303">Call 07958 465303</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Smooth walls. Sharp coving.</h1>
+    <p class="lead">Plastering, skimming and rendering for homes in Ealing and across West London.</p>
+    <div class="btns">
+      <a class="btn p" href="#contact">Ask for a quote</a>
+      <a class="btn" href="#services">See what we plaster</a>
+    </div>
+  </div>
+  <div>
+    <div class="wall" id="wall" style="--x:50%">
+      <div class="rough" aria-hidden="true">
+        <img src="mcpartlin-before.png" alt="Ceiling and room before plastering" fetchpriority="high">
+      </div>
+      <div class="smooth" aria-hidden="true">
+        <img src="mcpartlin-after.png" alt="Finished room after plastering" fetchpriority="high">
+      </div>
+      <span class="tag l">Before</span><span class="tag r">After</span>
+      <div class="edge" aria-hidden="true"></div>
+      <input type="range" min="5" max="95" value="50" aria-label="Drag to compare a rough wall with a skimmed wall" id="rng">
+    </div>
+    <p class="note">Drag across the image to compare the room before and after plastering.</p>
+  </div>
+</div>
+
+<section id="services">
+  <h2>What we plaster</h2>
+  <div class="svc">
+    <div><h3>Skimming</h3><p>A new finish on walls and ceilings, ready for paint or paper.</p></div>
+    <div><h3>Old ceilings</h3><p>Plastering over old ceilings, from small repairs to a full redo.</p></div>
+    <div><h3>Coving and cornicing</h3><p>Coving fitted. Cornicing and mouldings supplied or repaired.</p></div>
+    <div><h3>Stud walls</h3><p>Stud walls built and plastered.</p></div>
+    <div><h3>External rendering</h3><p>Render to repair cracks in outside walls, plus pebble-dashing.</p></div>
+    <div><h3>Insurance repairs</h3><p>Plastering after damage, as part of an insurance-related repair.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="two">
+    <div>
+      <h2>Who does the work</h2>
+      <p>I’m Ciaron McPartlin, an Ealing-based plasterer. Most of my customers are homeowners, and I also work alongside local trades, including painters and decorators, builders, electricians and garden designers.</p>
+      <p>If you’re a painter, builder or fitter looking for a plasterer, give me a call and we can talk through the job.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="review-head">
+    <div>
+      <h2>What customers say</h2>
+      <p>Customers value the care and determination I bring to every job.</p>
+    </div>
+    <a class="review-score" href="https://www.thebestof.co.uk/local/ealing/business-guide/feature/c-mcpartlin-plastering-specialist/reviews/" target="_blank" rel="noopener noreferrer" aria-label="5 out of 5 from 56 customer reviews on TheBestOf Ealing">
+      <div class="rate"><span id="ratingAverage">5.0</span> / 5 <small>out of <span id="ratingCount">56</span></small></div>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <small class="rating-note">TheBestOf Ealing reviews plus approved reviews from this site</small>
+    </a>
+  </div>
+  <div class="review-grid">
+    <article class="review-card">
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <blockquote>“Extremely professional, punctual, tidy.”</blockquote>
+      <p>Adam N · October 2026 · <a href="https://www.thebestof.co.uk/local/ealing/business-guide/feature/c-mcpartlin-plastering-specialist/reviews/" target="_blank" rel="noopener noreferrer">TheBestOf Ealing</a></p>
+    </article>
+    <article class="review-card">
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <blockquote>“Did an immaculate job of plastering two of our bedroom walls, and was an absolute pleasure to deal with.”</blockquote>
+      <p>Sarah R · September 2024 · <a href="https://www.thebestof.co.uk/local/ealing/business-guide/feature/c-mcpartlin-plastering-specialist/reviews/" target="_blank" rel="noopener noreferrer">TheBestOf Ealing</a></p>
+    </article>
+  </div>
+
+  <div id="siteReviews" class="review-grid" aria-live="polite"></div>
+  <div class="review-form">
+    <div class="review-form-copy">
+      <h3>Share your experience</h3>
+      <p>Had plastering work done by Ciaron? Leave a rating and a short review.</p>
+    </div>
+    <form id="reviewForm">
+      <div class="form-row">
+        <label for="reviewName">Name to display</label>
+        <input id="reviewName" name="name" type="text" maxlength="60" autocomplete="name" required>
+      </div>
+      <fieldset class="rating-choice">
+        <legend>Your rating</legend>
+        <div class="rating-options">
+          <label><input type="radio" name="rating" value="1" required><span aria-hidden="true">★</span><span class="sr-only">1 star</span></label>
+          <label><input type="radio" name="rating" value="2"><span aria-hidden="true">★</span><span class="sr-only">2 stars</span></label>
+          <label><input type="radio" name="rating" value="3"><span aria-hidden="true">★</span><span class="sr-only">3 stars</span></label>
+          <label><input type="radio" name="rating" value="4"><span aria-hidden="true">★</span><span class="sr-only">4 stars</span></label>
+          <label><input type="radio" name="rating" value="5" checked><span aria-hidden="true">★</span><span class="sr-only">5 stars</span></label>
+        </div>
+      </fieldset>
+      <div class="form-row">
+        <label for="reviewText">Your review</label>
+        <textarea id="reviewText" name="review" rows="4" minlength="10" maxlength="1200" required></textarea>
+      </div>
+      <label class="review-trap" aria-hidden="true">Leave this field blank<input name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="review-consent">Reviews are checked before they appear. Your display name and review will be public if approved.</p>
+      <div class="review-submit-row">
+        <button class="review-submit" type="submit">Send review</button>
+        <p id="reviewStatus" class="review-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+  <div class="review-actions">
+    <a class="review-link primary" href="https://www.thebestof.co.uk/local/ealing/recommend/?id=50c093357a6d5dc964000008" target="_blank" rel="noopener noreferrer">★ Leave a review</a>
+    <a class="review-link" href="https://www.thebestof.co.uk/local/ealing/business-guide/feature/c-mcpartlin-plastering-specialist/reviews/" target="_blank" rel="noopener noreferrer">Read all 56 reviews</a>
+  </div>
+</section>
+
+<section>
+  <h2>Where we work</h2>
+  <ul class="areas">
+    <li>Ealing</li><li>West Ealing</li><li>Northfields</li><li>Hanwell</li><li>Acton</li><li>Greenford</li><li>Southall</li><li>Perivale</li>
+  </ul>
+  <p class="note">Based in Ealing and working across nearby West London boroughs. Ask if your area is not listed.</p>
+</section>
+
+<section id="contact" style="border-top:0;padding-top:0">
+  <div class="contact">
+    <h2>Get a quote</h2>
+    <a href="tel:07958465303">07958 465303</a>
+    <a href="tel:02089983455">020 8998 3455</a>
+    <a href="mailto:cmc.plastering@hotmail.co.uk" style="font-size:clamp(1.1rem,3.4vw,1.6rem)">cmc.plastering@hotmail.co.uk</a>
+    <p>Tell us the room, the job and your postcode, and ask about availability.</p>
+  </div>
+</section>
+</main>
+
+<footer>&copy; 2013 C McPartlin Plastering Specialist, Ealing, West London.</footer>
+</div>
+
+<script>
+(function(){
+  var w=document.getElementById('wall'),r=document.getElementById('rng');
+  function s(){w.style.setProperty('--x',r.value+'%')}
+  r.addEventListener('input',s);s();
+})();
+</script>
+
+<script>
+(function(){
+  const average = document.getElementById('ratingAverage');
+  const count = document.getElementById('ratingCount');
+  const list = document.getElementById('siteReviews');
+  const form = document.getElementById('reviewForm');
+  const status = document.getElementById('reviewStatus');
+  const BASE = location.protocol === 'file:' ? 'http://127.0.0.1:8788' : '';
+
+  function addReviewCard(review){
+    const card = document.createElement('article');
+    card.className = 'review-card';
+    const stars = document.createElement('div');
+    stars.className = 'stars';
+    stars.setAttribute('aria-label', review.rating + ' out of 5 stars');
+    stars.textContent = '★★★★★'.slice(0, review.rating) + '☆☆☆☆☆'.slice(0, 5 - review.rating);
+    const quote = document.createElement('blockquote');
+    quote.textContent = '“' + review.review + '”';
+    const byline = document.createElement('p');
+    byline.textContent = review.name + ' · Website review';
+    card.append(stars, quote, byline);
+    list.append(card);
+  }
+
+  async function refreshReviews(){
+    try{
+      const response = await fetch(BASE + '/api/reviews', {headers:{'Accept':'application/json'}});
+      if(!response.ok) return;
+      const data = await response.json();
+      average.textContent = Number(data.average).toFixed(1);
+      count.textContent = data.reviewCount;
+      list.replaceChildren();
+      data.reviews.forEach(addReviewCard);
+    }catch(_error){ /* The profile remains readable if the API is offline. */ }
+  }
+
+  form.addEventListener('submit', async function(event){
+    event.preventDefault();
+    if(!form.reportValidity()) return;
+    const submit = form.querySelector('button[type="submit"]');
+    const values = new FormData(form);
+    submit.disabled = true;
+    status.textContent = 'Sending…';
+    try{
+      const response = await fetch(BASE + '/api/reviews', {
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({name:values.get('name'),rating:Number(values.get('rating')),review:values.get('review'),website:values.get('website')})
+      });
+      const result = await response.json();
+      if(!response.ok) throw new Error(result.error || 'Could not send your review.');
+      form.reset();
+      status.textContent = 'Thanks. Your review has been received and will appear after approval.';
+    }catch(_error){
+      status.textContent = 'The review service is not connected yet. Please try again later.';
+    }finally{
+      submit.disabled = false;
+    }
+  });
+  refreshReviews();
+})();
+</script>
+</body>
+</html>

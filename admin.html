@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review moderation | C McPartlin Plastering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9ebe8;--panel:#dadeda;--ink:#1d2326;--mute:#555f62;--acc:#2a4bd7;--onacc:#fff;--line:#b9c0bb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Public Sans",system-ui,sans-serif}.wrap{max-width:850px;margin:0 auto;padding:2rem 1.2rem}h1,h2{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1}h1{font-size:2rem;margin:0 0 .5rem}.intro{color:var(--mute);margin:0 0 1.5rem}.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.25rem;margin:1rem 0}.row{display:flex;gap:.7rem;flex-wrap:wrap}.row input{flex:1;min-width:16rem;padding:.7rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}button{padding:.65rem 1rem;border:0;border-radius:4px;background:var(--acc);color:var(--onacc);font:600 1rem "Public Sans",sans-serif;cursor:pointer}.reject{background:var(--ink)}.meta{color:var(--mute);font-size:.9rem}.actions{display:flex;gap:.5rem;margin-top:1rem}.message{color:var(--mute)}blockquote{margin:1rem 0}
+</style>
+</head><body><main class="wrap">
+<h1>Review moderation</h1>
+<p class="intro">Sign in with the admin token you saved in Cloudflare. Approve genuine customer reviews to publish them and include their ratings in the site average.</p>
+<section class="panel"><label for="token">Admin token</label><div class="row"><input id="token" type="password" autocomplete="off" placeholder="Paste your Cloudflare secret"><button id="load" type="button">Load pending reviews</button></div><p id="message" class="message" role="status"></p></section>
+<div id="pending" aria-live="polite"></div>
+<p><a href="/">Back to the website</a></p>
+</main><script>
+(function(){
+ const token=document.getElementById('token'), message=document.getElementById('message'), pending=document.getElementById('pending');
+ async function call(url,options={}){const response=await fetch(url,{...options,headers:{'Content-Type':'application/json','Authorization':'Bearer '+token.value,...(options.headers||{})}});const data=await response.json();if(!response.ok)throw new Error(data.error||'Request failed.');return data;}
+ function card(item){const el=document.createElement('article');el.className='card';const title=document.createElement('strong');title.textContent=item.name+' · '+item.rating+'/5';const date=document.createElement('p');date.className='meta';date.textContent=new Date(item.created_at).toLocaleString('en-GB');const quote=document.createElement('blockquote');quote.textContent=item.review;const actions=document.createElement('div');actions.className='actions';for(const [label,status,cls] of [['Approve','approved',''],['Reject','rejected','reject']]){const button=document.createElement('button');button.type='button';button.textContent=label;button.className=cls;button.addEventListener('click',async()=>{button.disabled=true;try{await call('/api/admin/reviews',{method:'PATCH',body:JSON.stringify({id:item.id,status})});el.remove();message.textContent='Review '+status+'.';}catch(e){button.disabled=false;message.textContent=e.message;}});actions.append(button);}el.append(title,date,quote,actions);return el;}
+ async function load(){message.textContent='Loading…';pending.replaceChildren();try{const data=await call('/api/admin/reviews');if(!data.reviews.length){message.textContent='No reviews are waiting for approval.';return;}message.textContent=data.reviews.length+' review(s) waiting for approval.';data.reviews.forEach(item=>pending.append(card(item)));}catch(e){message.textContent=e.message;}}
+ document.getElementById('load').addEventListener('click',load);
+})();
+</script></body></html>
